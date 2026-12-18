@@ -1,0 +1,41 @@
+<p align="center">
+  <img src="./assets/kzlabs_banner.svg" alt="Kaze Labs — Hardware & Applied AI R&D" width="100%" />
+</p>
+
+<br/>
+
+## About
+
+**Kaze Labs** is an independent R&D workspace focused on building hardware-to-software systems where **real silicon meets applied AI**.
+
+We prioritize clean engineering over hype: reproducible embedded bring-up, millimeter-accurate technical documentation, local-first AI tools, and verifiable hardware tests.
+
+- **Focus Areas:** Biomedical Instrumentation · Embedded Firmware · Custom PCB Design · Offline / Edge AI
+- **Engineering Standard:** Clear documentation, schematic-grade diagrams, and tested deliverables
+- **Location:** Lima, Peru
+
+---
+
+## Featured Projects
+
+| Repository | Description | Stack |
+| :--- | :--- | :--- |
+| **`stm32-hardware-labs`** *(coming next)* | Verified STM32 bring-up labs (`F103`, `F401RE`, `G474`, `WB55`) featuring custom 1:1 mm SVG wiring diagrams, pinout references, and test logs. | `C` · `STM32 HAL` · `SVG` |
+| **`svg-hardware-library`** *(coming next)* | Precision `2.54 mm` grid vector component library (23+ boards including Nucleo-F401RE, Tang Nano 20K, XIAO ESP32-C6, CYD 2.8", E-Paper 2.9"). | `SVG XML` · `CAD Docs` |
+| **`MedCore-CLI`** *(in preparation)* | 100% offline clinical & biomedical terminal assistant built in Rust over `medgemma2` for private local inference and multimodal analysis. | `Rust` · `Ollama` · `Axum` |
+| **`DropPath`** *(in preparation)* | Compact always-on-top desktop utility designed for AI agent context hygiene: captures long text/screenshots locally and copies clean `@file` paths. | `Python / UI` · `DevTools` |
+
+---
+
+## Core Technical Stack
+
+- **Embedded & Hardware:** STM32 (`Cortex-M0/M4/M33`), WCH `CH32` RISC-V, `ESP32-S3 / C6`, Sipeed Tang Nano FPGA, SWD / ST-Link, SPI / I2C / UART
+- **Languages:** `C` · `C++` · `Rust` · `Python` · `TypeScript`
+- **Simulation & Design:** LTspice, STM32CubeIDE, Fusion 360, LaTeX, Vector SVG Documentation
+- **AI & Data:** Local/Edge LLMs (Ollama, MedGemma 2), Multimodal Pipelines, Altair / DIKW Analytics
+
+---
+
+<p align="center">
+  <sub><i>Stealth Black &amp; ENIG Gold — Forged at Kaze Labs.</i></sub>
+</p>
