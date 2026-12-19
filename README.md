@@ -23,7 +23,7 @@ We prioritize clean engineering over hype: reproducible embedded bring-up, milli
 | [**`stm32-hardware-labs`**](https://github.com/kzlabs-devs/stm32-hardware-labs) | Verified STM32 bring-up labs (`F103`, `G474`, `WB55`) with reproducible CubeMX `.ioc` configs and BLE UART telemetry (`CH9143`). | `C` · `STM32 HAL` · `SVG` |
 | [**`svg-hardware-library`**](https://github.com/kzlabs-devs/svg-hardware-library) | Precision `2.54 mm` grid vector component library (23+ boards including Nucleo-F401RE, Tang Nano 20K, XIAO ESP32-C6, CYD 2.8", E-Paper 2.9"). | `SVG XML` · `CAD Docs` |
 | **`MedCore-CLI`** *(in preparation)* | 100% offline clinical & biomedical terminal assistant built in Rust over `medgemma2` for private local inference and multimodal analysis. | `Rust` · `Ollama` · `Axum` |
-| **`DropPath`** *(in preparation)* | Compact always-on-top desktop utility designed for AI agent context hygiene: captures long text/screenshots locally and copies clean `@file` paths. | `Python / UI` · `DevTools` |
+| [**`DropPath`**](https://github.com/kzlabs-devs/droppath) | Compact always-on-top desktop utility designed for AI agent context hygiene: captures long text/screenshots locally and copies clean `@file` paths. | `Electron` · `JS` · `DevTools` |
 
 ---
 
