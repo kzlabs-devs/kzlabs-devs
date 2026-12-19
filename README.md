@@ -21,7 +21,7 @@ We prioritize clean engineering over hype: reproducible embedded bring-up, milli
 | Repository | Description | Stack |
 | :--- | :--- | :--- |
 | **`stm32-hardware-labs`** *(coming next)* | Verified STM32 bring-up labs (`F103`, `F401RE`, `G474`, `WB55`) featuring custom 1:1 mm SVG wiring diagrams, pinout references, and test logs. | `C` · `STM32 HAL` · `SVG` |
-| **`svg-hardware-library`** *(coming next)* | Precision `2.54 mm` grid vector component library (23+ boards including Nucleo-F401RE, Tang Nano 20K, XIAO ESP32-C6, CYD 2.8", E-Paper 2.9"). | `SVG XML` · `CAD Docs` |
+| [**`svg-hardware-library`**](https://github.com/kzlabs-devs/svg-hardware-library) | Precision `2.54 mm` grid vector component library (23+ boards including Nucleo-F401RE, Tang Nano 20K, XIAO ESP32-C6, CYD 2.8", E-Paper 2.9"). | `SVG XML` · `CAD Docs` |
 | **`MedCore-CLI`** *(in preparation)* | 100% offline clinical & biomedical terminal assistant built in Rust over `medgemma2` for private local inference and multimodal analysis. | `Rust` · `Ollama` · `Axum` |
 | **`DropPath`** *(in preparation)* | Compact always-on-top desktop utility designed for AI agent context hygiene: captures long text/screenshots locally and copies clean `@file` paths. | `Python / UI` · `DevTools` |
 
