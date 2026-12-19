@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/kzlabs_banner.svg" alt="Kaze Labs — Hardware & Applied AI R&D" width="100%" />
+  <img src="./assets/kzlabs_banner.png" alt="Kaze Labs — Hardware & Applied AI R&D" width="100%" />
 </p>
 
 <br/>
