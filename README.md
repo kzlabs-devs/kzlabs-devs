@@ -24,6 +24,7 @@ We prioritize clean engineering over hype: reproducible embedded bring-up, milli
 | [**`svg-hardware-library`**](https://github.com/kzlabs-devs/svg-hardware-library) | Precision `2.54 mm` grid vector component library (23+ boards including Nucleo-F401RE, Tang Nano 20K, XIAO ESP32-C6, CYD 2.8", E-Paper 2.9"). | `SVG XML` · `CAD Docs` |
 | [**`MedCore-CLI`**](https://github.com/kzlabs-devs/medcore-cli) | 100% offline clinical &amp; biomedical terminal assistant built in Rust over `medgemma2:e4b` for private local inference. | `Rust` · `Ollama` · `MedGemma 2` |
 | [**`DropPath`**](https://github.com/kzlabs-devs/droppath) | Compact always-on-top desktop utility designed for AI agent context hygiene: captures long text/screenshots locally and copies clean `@file` paths. | `Electron` · `JS` · `DevTools` |
+| [**`kvg`**](https://github.com/kzlabs-devs/kvg) | Compact binary vector graphics engine in pure C99 for STM32 with SVG compiler, 11 curated single-stroke fonts, and live UART/MCP streaming. | `C99` · `Python` · `MCP` |
 | [**`kvg-oled-sim`**](https://github.com/kzlabs-devs/kvg-oled-sim) ([*live demo*](https://kzlabs-devs.github.io/kvg-oled-sim/)) | Zero-dependency `128×64` 1-bit SSD1306 OLED browser simulator: 18 animated companion eye expressions &amp; real-time KVG vector engine preview. | `HTML5` · `Canvas` · `SVG` |
 
 ---
